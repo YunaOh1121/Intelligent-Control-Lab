@@ -9,11 +9,11 @@ proofer: false
 # site social media and other links
 links:
   email: yuna@kongju.ac.kr
-  orcid: 0000-0001-8713-9213
-  google-scholar: ETJoidYAAAAJ
-  github: YunaOh1121
-  twitter: YunaOh1121
-  youtube: YunaOh1121
+  #orcid: 0000-0001-8713-9213
+  google-scholar: https://scholar.google.com/citations?view_op=list_works&hl=ko&user=_UahU7wAAAAJ
+  #github: YunaOh1121
+  #twitter: YunaOh1121
+  #youtube: YunaOh1121
 
 ### jekyll settings
 
