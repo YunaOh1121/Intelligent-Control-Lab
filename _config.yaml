@@ -1,7 +1,7 @@
 # site properties and page defaults
 title: Intelligent Control Lab
 subtitle: Kongju National University
-description: Reinforcement learning / Imitation learning  / Optimal Control / Multi-Agent System
+description: Reinforcement learning / Imitation learning / Optimal Control / Multi-Agent System
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
