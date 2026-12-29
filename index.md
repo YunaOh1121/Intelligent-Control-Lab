@@ -1,9 +1,9 @@
 ---
 ---
 
-# YunaOh1121's Website
+# Intelligent Control Lab
 
-An engaging 1-3 sentence description of your lab.
+Reinforcement Learning / Imitation Learning / Optimal Control / Multi-Agent Systems
 
 {% include section.html %}
 
