@@ -1,7 +1,7 @@
 # site properties and page defaults
-title: YunaOh1121
-subtitle: 
-description: An engaging 1-3 sentence description of your lab.
+title: Intelligent Control Lab
+subtitle: Kongju National University
+description: Reinforcement learning / Imitation learning  / Optimal Control / Multi-Agent System
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
